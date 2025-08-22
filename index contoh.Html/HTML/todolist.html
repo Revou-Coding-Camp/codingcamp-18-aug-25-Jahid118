@@ -1,0 +1,56 @@
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulir Pendaftaran</title>
+  <link rel="stylesheet" href="/Css1/style.css">
+  <script src="/java/todolist.js"></script>
+</head>
+<body>
+
+  <h1>Formulir Pendaftaran</h1>
+
+
+  <form id="formPendaftaran">
+    <label>Email</label>
+    <input type="email" id="email" required>
+
+    <label>Nama</label>
+    <input type="text" id="nama" required>
+
+    <label>Tempat Lahir</label>
+    <input type="text" id="tempat" required>
+
+    <label>Tanggal Lahir</label>
+    <input type="date" id="tanggal" required>
+
+    <label>Jenis Kelamin</label>
+    <input type="radio" name="jk" value="Laki-laki" required> Laki-laki
+    <input type="radio" name="jk" value="Perempuan"> Perempuan
+
+    <label>Minat dan Bakat Ekstrakurikuler</label>
+    <select id="ekstra">
+      <option value="Pramuka">Pramuka</option>
+      <option value="Paskibra">Paskibra</option>
+      <option value="Basket">Basket</option>
+      <option value="Futsal">Futsal</option>
+    </select>
+
+    <div class="checkbox">
+      <input type="checkbox" id="setuju" required> 
+      Saya setuju dengan semua ketentuan dan aturan yang berlaku
+    </div>
+
+    <button type="submit">Tambahkan</button>
+  </form>
+
+  <h2 style="text-align:center;">Daftar Pendaftar</h2>
+  <ul id="listPendaftar"></ul>
+
+  <script src="script.js"></script>
+    <div>
+    <button>
+      <a href="Home.html">Home</a>
+    </button>
+  </div>
+</body>
+</html>
